@@ -1,0 +1,4 @@
+mcp==1.28.0
+PubChemPy==1.0.5
+requests==2.33.1
+
